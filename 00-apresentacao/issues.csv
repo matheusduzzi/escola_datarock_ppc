@@ -1,0 +1,13 @@
+id,titulo,status,prioridade,responsavel,depende_de,pai,aceite
+DEMO-1,Dúvida: JOIN no exercício da aula 04 (Bruno),done,alta,tutoria,,,resposta com dica e sem a solução inteira
+DEMO-2,Revisar a resposta da DEMO-1,done,alta,revisao-tecnica,,DEMO-1,resposta bate com a solução do exercício
+DEMO-3,Rascunho: dica nova para a aula 05,done,media,conteudista,,,rascunho revisado pela revisão técnica
+DEMO-4,Pedido de certificado (Carla),todo,media,diretoria-academica,,,decisão da coordenação anotada na issue
+DEMO-5,Revisar o rascunho da DEMO-3,todo,media,revisao-tecnica,DEMO-3,,parecer com os pontos revistos
+DEMO-6,Pôr a resposta da DEMO-1 na FAQ do curso,todo,baixa,conteudista,DEMO-7,,FAQ com a pergunta nova
+DEMO-7,Aprovar o texto novo da FAQ,todo,baixa,,,,
+DEMO-8,Dúvida: erro ao rodar o kit (Diego),in_progress,alta,tutoria,,,resposta com o comando que resolve
+DEMO-9,Dúvida: data de entrega do projeto final (Elisa),blocked,media,revisao-tecnica,DEMO-15,,resposta com a data
+DEMO-10,Bruno pede para falar com uma pessoa,todo,alta,diretoria-academica,,DEMO-1,
+DEMO-11,Backlog: ajustar o exercício da aula 04,todo,baixa,conteudista,,DEMO-1,exercício revisto
+DEMO-12,Fechamento da semana,todo,media,diretoria-academica,DEMO-4;DEMO-8,,contagem das issues da semana

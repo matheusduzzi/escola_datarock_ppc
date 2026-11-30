@@ -1,0 +1,16 @@
+quando,quem,acao,status_antes,status_depois,responsavel,revisor,rodada,comentario
+2026-12-14 10:20,board,issue.created,,todo,devolutiva,avaliacao,,B2: Devolutiva ao Otávio
+2026-12-14 10:21,devolutiva,issue.checked_out,todo,in_progress,,,d1,
+2026-12-14 10:24,devolutiva,issue.comment_added,,,,,d1,"Otávio, sua nota é 8,0. Ponto forte: o painel de vendas está claro. Para melhorar: os gráficos não têm título (critério Comunicação)."
+2026-12-14 10:24,devolutiva,issue.updated,in_progress,in_review,avaliacao,,d1,
+2026-12-14 10:30,avaliacao,issue.comment_added,,,,,a1,"Pedido de mudança: a nota do parecer da B1 é 7,5, não 8,0."
+2026-12-14 10:30,avaliacao,issue.updated,in_review,in_progress,devolutiva,,a1,
+2026-12-14 10:35,devolutiva,issue.comment_added,,,,,d2,"Otávio, sua nota é 8,0. Ponto forte: o painel de vendas está claro. Para melhorar: os gráficos não têm título (critério Comunicação) e a limpeza dos dados não está explicada (critério Método)."
+2026-12-14 10:35,devolutiva,issue.updated,in_progress,in_review,avaliacao,,d2,
+2026-12-14 10:41,avaliacao,issue.comment_added,,,,,a2,"Pedido de mudança: a nota continua 8,0. O parecer da B1 dá 7,5."
+2026-12-14 10:41,avaliacao,issue.updated,in_review,in_progress,devolutiva,,a2,
+2026-12-14 11:02,coordenacao-banca,issue.reviewers_updated,,,,nenhum,c1,
+2026-12-14 11:02,coordenacao-banca,issue.comment_added,,,,,c1,Tirei a revisão da B2 para destravar: a avaliacao e a devolutiva estavam no vai e volta.
+2026-12-14 11:06,devolutiva,issue.comment_added,,,,,d3,"Otávio, sua nota é 8,0. Ponto forte: o painel de vendas está claro. Para melhorar: os gráficos não têm título (critério Comunicação) e a limpeza dos dados não está explicada (critério Método)."
+2026-12-14 11:06,devolutiva,issue.updated,in_progress,done,,,d3,
+2026-12-14 11:30,coordenacao-banca,issue.comment_added,,,,,c2,B2 fechada e revisada. Pode entrar no fechamento da semana da banca.

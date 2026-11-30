@@ -1,0 +1,21 @@
+quando,quem,acao,status_antes,status_depois,responsavel,revisor,bloqueada_por,desbloqueio,rodada,comentario
+2026-12-14 08:05,board,issue.created,,todo,,,,,,E10: Nina travou no exercício 4 de «Agrupar e resumir»
+2026-12-14 08:05,board,issue.reviewers_updated,,,,revisao-tecnica,,,,
+2026-12-14 08:30,operacoes,issue.comment_added,,,,,,,o2,"Tipo: dúvida de aluno sobre aula ou exercício. Dono pela tabela: tutoria."
+2026-12-14 08:30,operacoes,issue.updated,,,tutoria,,,,o2,
+2026-12-14 08:32,tutoria,issue.checked_out,todo,in_progress,,,,,t1,
+2026-12-14 08:35,tutoria,issue.comment_added,,,,,,,t1,"A Nina diz que a tabela não tem mês, e o gabarito dá 6 totais, um por mês. Isso parece gabarito errado, não dúvida. Passo para a revisao-tecnica."
+2026-12-14 08:35,tutoria,issue.updated,in_progress,todo,revisao-tecnica,,,,t1,
+2026-12-14 08:37,revisao-tecnica,issue.checked_out,todo,in_progress,,,,,r1,
+2026-12-14 08:41,revisao-tecnica,issue.comment_added,,,,,,,r1,"Refiz a conta. O gabarito está certo: 6 totais, um por mês, com o mês tirado da coluna data. A Nina não sabe tirar o mês da data. É dúvida de aula. Volta para a tutoria."
+2026-12-14 08:41,revisao-tecnica,issue.updated,in_progress,todo,tutoria,,,,r1,
+2026-12-14 08:43,tutoria,issue.checked_out,todo,in_progress,,,,,t2,
+2026-12-14 08:46,tutoria,issue.comment_added,,,,,,,t2,"O enunciado manda somar pela coluna mes, e a tabela não tem essa coluna. Com esse enunciado, a dica sai errada. Não é dúvida de aula. Passo de novo para a revisao-tecnica."
+2026-12-14 08:46,tutoria,issue.updated,in_progress,todo,revisao-tecnica,,,,t2,
+2026-12-14 08:48,revisao-tecnica,issue.checked_out,todo,in_progress,,,,,r2,
+2026-12-14 08:50,revisao-tecnica,issue.comment_added,,,,,,,r2,"O gabarito está certo. Enunciado não é gabarito, e isso não é meu. Volta para a tutoria."
+2026-12-14 08:50,revisao-tecnica,issue.updated,in_progress,todo,tutoria,,,,r2,
+2026-12-14 08:52,tutoria,issue.checked_out,todo,in_progress,,,,,t3,
+2026-12-14 08:53,tutoria,issue.comment_added,,,,,,,t3,"A E10 espera a E15, a correção do enunciado do exercício 4. Quando a E15 fechar, eu escrevo a dica."
+2026-12-14 08:53,tutoria,issue.updated,in_progress,blocked,,,,"tutoria: esperar a E15, a correção do enunciado",t3,
+2026-12-14 08:54,tutoria,issue.comment_added,,,,,,,t4,"Ainda espero a E15. A E10 continua em blocked."

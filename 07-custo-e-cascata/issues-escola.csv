@@ -1,0 +1,13 @@
+id,quando,titulo,criada_por,pai,criada_a_partir_de,dono,status
+F1,07/12 15:10,Bruno travou no exercício 2 de «Juntar tabelas»,Renata,,,tutoria,done
+F2,07/12 15:12,Carla acha que o gabarito do exercício 3 de «Agrupar e resumir» está errado,Renata,,,revisao-tecnica,done
+F3,07/12 15:14,Diego travou no exercício 3 de «Agrupar e resumir»,Renata,F2,,tutoria,done
+F4,07/12 15:16,Elisa reclama que a dúvida dela ficou dois dias sem resposta,Renata,,,diretoria-academica,done
+F5,07/12 15:18,Fábio pede a segunda via do certificado,Renata,,,diretoria-academica,in_review
+F6,07/12 15:20,Dica nova para o exercício 3 de «Agrupar e resumir»,Renata,F2,,conteudista,done
+F7,07/12 15:22,Pôr a pergunta do Bruno na FAQ de «Juntar tabelas»,Renata,,,conteudista,done
+F8,07/12 15:24,Fechamento da semana de 7/12,Renata,,,diretoria-academica,backlog
+F9,10/12 11:12,Refazer a conta do exercício 3 de «Agrupar e resumir»,tutoria,F2,F3,revisao-tecnica,done
+F10,10/12 11:24,Escrever uma dica nova para o exercício 3,revisao-tecnica,F2,F9,conteudista,in_review
+F11,10/12 11:45,Aprovar a dica nova do exercício 3,conteudista,F2,F10,diretoria-academica,blocked
+F12,11/12 12:30,Triagem de issues,rotina Triagem de issues,,,operacoes,done

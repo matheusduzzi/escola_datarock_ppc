@@ -1,0 +1,9 @@
+quando,quem,acao,status_antes,status_depois,responsavel,revisor,rodada,comentario
+2026-12-07 15:10,board,issue.created,,backlog,,,,F1: Bruno travou no exercício 2 de «Juntar tabelas»
+2026-12-07 15:42,board,issue.reviewers_updated,,,,revisao-tecnica,,
+2026-12-10 09:00,board,issue.updated,backlog,todo,tutoria,,,
+2026-12-10 09:01,tutoria,issue.checked_out,todo,in_progress,,,t1,
+2026-12-10 09:04,tutoria,issue.comment_added,,,,,t1,"Bruno, no exercício 2 de «Juntar tabelas», junte clientes e pedidos pela coluna id_cliente, guardando todos os clientes, e fique com as linhas em que o pedido veio vazio. Dá 17 clientes."
+2026-12-10 09:04,tutoria,issue.updated,in_progress,in_review,revisao-tecnica,,t1,
+2026-12-10 09:15,revisao-tecnica,issue.comment_added,,,,,r2,"Aprovada. A dica diz o exercício 2 de «Juntar tabelas», não traz a consulta nem o resultado e termina com uma pergunta para o Bruno."
+2026-12-10 09:15,revisao-tecnica,issue.updated,in_review,done,,,r2,

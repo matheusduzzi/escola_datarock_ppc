@@ -1,0 +1,16 @@
+quando,quem,acao,status_antes,status_depois,responsavel,revisor,rodada,comentario
+2027-01-04 08:12,board,issue.created,,todo,,,,J2: Lara travou no exercício 4 de «Agrupar e resumir»
+2027-01-04 08:12,board,issue.reviewers_updated,,,,revisao-tecnica,,
+2027-01-04 08:30,operacoes,issue.comment_added,,,,,o1,"Tipo: dúvida de aluno sobre aula ou exercício. Dono pela tabela: tutoria."
+2027-01-04 08:30,operacoes,issue.updated,,,tutoria,,o1,
+2027-01-04 08:31,tutoria,issue.checked_out,todo,in_progress,,,t1,
+2027-01-04 08:34,tutoria,issue.comment_added,,,,,t1,"Lara, no exercício 4 de «Agrupar e resumir», troque o agrupamento pela data inteira por substr(data, 1, 7). Aí sai um total por mês, 6 linhas."
+2027-01-04 08:34,tutoria,issue.updated,in_progress,in_review,revisao-tecnica,,t1,
+2027-01-04 08:38,revisao-tecnica,issue.comment_added,,,,,r1,"Pedido de mudança: a dica traz a expressão do gabarito e o resultado, 6 linhas. O pronto quando pede a dica sem a solução inteira e com uma pergunta para a Lara."
+2027-01-04 08:38,revisao-tecnica,issue.updated,in_review,in_progress,tutoria,,r1,
+2027-01-04 08:40,tutoria,issue.comment_added,,,,,t2,"Abri a J4 para a conteudista: pôr na FAQ de «Agrupar e resumir» como tirar o mês da data. A Nina travou no mesmo ponto em dezembro."
+2027-01-04 08:41,tutoria,issue.comment_added,,,,,t2,"Lara, no exercício 4 de «Agrupar e resumir», a sua consulta agrupa pela data inteira, e cada venda tem uma data diferente. Por isso sai uma linha por venda. Que parte da data é igual em todas as vendas do mesmo mês?"
+2027-01-04 08:41,tutoria,issue.updated,in_progress,in_review,revisao-tecnica,,t2,
+2027-01-04 08:44,revisao-tecnica,issue.comment_added,,,,,r2,"Aprovada. A dica diz o exercício 4 de «Agrupar e resumir», não traz a consulta nem o resultado e termina com uma pergunta para a Lara."
+2027-01-04 08:44,revisao-tecnica,issue.updated,in_review,done,,,r2,
+2027-01-04 15:20,board,issue.comment_added,,,,,,"Lara: agrupei pela parte da data que tem o ano e o mês, e deu 6 linhas, uma por mês, de janeiro a junho. Obrigada!"

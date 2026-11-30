@@ -1,0 +1,11 @@
+rodada,quando,agente,issue,custo_usd
+o1,04/01 08:30,operacoes,J3,0.06
+t1,04/01 08:31,tutoria,J2,0.19
+d1,04/01 08:32,diretoria-academica,J1,0.09
+r1,04/01 08:38,revisao-tecnica,J2,0.10
+t2,04/01 08:40,tutoria,J2,0.17
+r2,04/01 08:44,revisao-tecnica,J2,0.09
+c1,04/01 09:02,conteudista,J4,0.24
+r3,04/01 09:10,revisao-tecnica,J4,0.11
+o2,04/01 12:30,operacoes,J5,0.05
+o3,04/01 16:30,operacoes,J6,0.05

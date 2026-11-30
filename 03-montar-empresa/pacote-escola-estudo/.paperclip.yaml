@@ -1,0 +1,53 @@
+schema: "paperclip/v1"
+# Pacote da cópia de estudo da Escola Datarock (aula 02 do curso Paperclip: orquestração de agentes).
+# Comentário só em linha própria.
+# Sem variável de ambiente e sem chave: o agente só ganha chave na aula 06, como segredo.
+schemaVersion: 7
+company:
+  requireBoardApprovalForNewAgents: true
+agents:
+  diretoria-academica:
+    role: "ceo"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 30
+    runtime:
+      heartbeat:
+        enabled: false
+  tutoria:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 20
+    runtime:
+      heartbeat:
+        enabled: false
+  revisao-tecnica:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 20
+    runtime:
+      heartbeat:
+        enabled: false
+  conteudista:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 30
+    runtime:
+      heartbeat:
+        enabled: false
+  operacoes:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 10
+    runtime:
+      heartbeat:
+        enabled: false

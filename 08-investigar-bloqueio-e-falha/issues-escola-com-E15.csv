@@ -1,0 +1,7 @@
+id,titulo,prioridade,dono,status
+E10,Nina travou no exercício 4 de «Agrupar e resumir»,high,tutoria,blocked
+E11,Rafael travou no exercício 1 de «Filtrar linhas»,high,tutoria,done
+E12,Sofia pede o link da aula ao vivo de quinta,medium,diretoria-academica,done
+E13,Tiago acha que o gabarito do exercício 2 de «Juntar tabelas» está errado,critical,revisao-tecnica,in_progress
+E14,Triagem de issues de 14/12,medium,operacoes,done
+E15,Corrigir o enunciado do exercício 4 de «Agrupar e resumir»,low,conteudista,todo

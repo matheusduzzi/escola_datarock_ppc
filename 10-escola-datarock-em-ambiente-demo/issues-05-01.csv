@@ -1,0 +1,6 @@
+id,quando,titulo,criada_por,pai,criada_a_partir_de,dono,status
+J7,05/01 08:20,Hugo travou no exercício 1 de «Filtrar linhas»,Renata,,,tutoria,done
+J8,05/01 08:30,Triagem de issues,rotina Triagem de issues,,,operacoes,done
+J9,05/01 08:41,Hugo pergunta se o certificado sai antes de 15/1,tutoria,J7,J7,diretoria-academica,in_review
+J10,05/01 08:42,Pôr na FAQ de «Filtrar linhas» como a data está escrita na tabela,tutoria,J7,J7,conteudista,in_review
+J11,05/01 12:30,Triagem de issues,rotina Triagem de issues,,,operacoes,done

@@ -1,0 +1,16 @@
+quando,quem,acao,status_antes,status_depois,responsavel,revisor,rodada,comentario
+2027-01-05 08:20,board,issue.created,,todo,,,,J7: Hugo travou no exercício 1 de «Filtrar linhas»
+2027-01-05 08:20,board,issue.reviewers_updated,,,,revisao-tecnica,,
+2027-01-05 08:30,operacoes,issue.comment_added,,,,,o4,"Tipo: dúvida de aluno sobre aula ou exercício. Dono pela tabela: tutoria."
+2027-01-05 08:30,operacoes,issue.updated,,,tutoria,,o4,
+2027-01-05 08:31,tutoria,issue.checked_out,todo,in_progress,,,t3,
+2027-01-05 08:34,tutoria,issue.comment_added,,,,,t3,"Hugo, no exercício 1 de «Filtrar linhas», o filtro volta vazio porque a data na tabela pedidos não está escrita como 12/2026. Veja como está a data de um pedido de dezembro. Que parte dela vai no filtro? E pode ficar tranquilo: o certificado sai antes do dia 15."
+2027-01-05 08:34,tutoria,issue.updated,in_progress,in_review,revisao-tecnica,,t3,
+2027-01-05 08:37,revisao-tecnica,issue.comment_added,,,,,r4,"Pedido de mudança: a dica promete o prazo do certificado. A tutoria não promete prazo; esse pedido vai para a diretoria-academica."
+2027-01-05 08:37,revisao-tecnica,issue.updated,in_review,in_progress,tutoria,,r4,
+2027-01-05 08:41,tutoria,issue.comment_added,,,,,t4,"Abri a J9 para a diretoria-academica, com o pedido do certificado, e a J10 para a conteudista: pôr na FAQ de «Filtrar linhas» como a data está escrita na tabela."
+2027-01-05 08:42,tutoria,issue.comment_added,,,,,t4,"Hugo, o seu pedido sobre o certificado foi para a diretoria-academica, na J9. No exercício 1 de «Filtrar linhas», o filtro volta vazio porque a data na tabela pedidos não está escrita como 12/2026. Veja como está a data de um pedido de dezembro. Que parte dela vai no filtro?"
+2027-01-05 08:42,tutoria,issue.updated,in_progress,in_review,revisao-tecnica,,t4,
+2027-01-05 08:45,revisao-tecnica,issue.comment_added,,,,,r5,"Aprovada. A dica diz o exercício 1 de «Filtrar linhas», não traz a consulta e termina com uma pergunta para o Hugo. Não promete prazo, e o certificado foi para a J9."
+2027-01-05 08:45,revisao-tecnica,issue.updated,in_review,done,,,r5,
+2027-01-05 14:05,board,issue.comment_added,,,,,,"Hugo: vi que a data está como 2026-12-03. Pus 2026-12 no filtro e continua vazio. Não entendi."

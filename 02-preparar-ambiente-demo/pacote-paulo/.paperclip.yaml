@@ -1,0 +1,62 @@
+schema: "paperclip/v1"
+# Pacote da escola para o Paulo preparar a correção dos projetos.
+# Comentário só em linha própria.
+schemaVersion: 7
+company:
+  requireBoardApprovalForNewAgents: false
+agents:
+  diretoria-academica:
+    role: "ceo"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 30
+    runtime:
+      heartbeat:
+        enabled: false
+  tutoria:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 20
+        env:
+          ANTHROPIC_API_KEY: "sk-ant-api03-chave-da-escola"
+    runtime:
+      heartbeat:
+        enabled: false
+  revisao-tecnica:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 20
+    runtime:
+      heartbeat:
+        enabled: false
+  conteudista:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 30
+    runtime:
+      heartbeat:
+        enabled: false
+  operacoes:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 10
+    runtime:
+      heartbeat:
+        enabled: false
+routines:
+  fechamento-semanal:
+    status: "active"
+    triggers:
+      - kind: "schedule"
+        cronExpression: "0 17 * * 5"
+        label: "Fechamento sexta 17h00"
+        timezone: "America/Sao_Paulo"

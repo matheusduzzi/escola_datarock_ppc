@@ -1,0 +1,5 @@
+id,titulo,prioridade,dono,status
+B1,Projeto final do Otávio,medium,avaliacao,done
+B2,Devolutiva ao Otávio,medium,devolutiva,done
+B14,Otávio pede revisão da nota do projeto final,medium,avaliacao,blocked
+B15,Parecer novo do Paulo sobre o critério Método do Otávio,medium,,backlog

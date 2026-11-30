@@ -1,0 +1,7 @@
+id,quando,titulo,criada_por,pai,criada_a_partir_de,dono,status
+J1,04/01 08:05,Igor pede o link da aula ao vivo de quinta,Renata,,,diretoria-academica,done
+J2,04/01 08:12,Lara travou no exercício 4 de «Agrupar e resumir»,Renata,,,tutoria,done
+J3,04/01 08:30,Triagem de issues,rotina Triagem de issues,,,operacoes,done
+J4,04/01 08:40,Pôr na FAQ de «Agrupar e resumir» como tirar o mês da data,tutoria,J2,J2,conteudista,in_review
+J5,04/01 12:30,Triagem de issues,rotina Triagem de issues,,,operacoes,done
+J6,04/01 16:30,Triagem de issues,rotina Triagem de issues,,,operacoes,done

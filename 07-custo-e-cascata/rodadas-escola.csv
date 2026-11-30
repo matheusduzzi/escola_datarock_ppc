@@ -1,0 +1,19 @@
+rodada,quando,agente,issue,custo_usd
+t1,10/12 09:01,tutoria,F1,0.18
+r1,10/12 09:07,revisao-tecnica,F1,0.09
+t2,10/12 09:11,tutoria,F1,0.16
+r2,10/12 09:15,revisao-tecnica,F1,0.08
+r3,10/12 10:30,revisao-tecnica,F2,0.22
+d1,10/12 10:58,diretoria-academica,F2,0.07
+t3,10/12 11:10,tutoria,F3,0.20
+r4,10/12 11:16,revisao-tecnica,F3,0.09
+r5,10/12 11:20,revisao-tecnica,F9,0.11
+c1,10/12 11:41,conteudista,F10,0.31
+d2,10/12 12:05,diretoria-academica,F11,0.12
+d3,10/12 14:00,diretoria-academica,F4,0.11
+d4,10/12 14:20,diretoria-academica,F5,0.09
+c2,11/12 09:10,conteudista,F6,0.27
+r6,11/12 09:20,revisao-tecnica,F6,0.10
+c3,11/12 09:40,conteudista,F7,0.19
+r7,11/12 09:50,revisao-tecnica,F7,0.08
+o1,11/12 12:30,operacoes,F12,0.06

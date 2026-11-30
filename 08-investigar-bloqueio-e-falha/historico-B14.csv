@@ -1,0 +1,14 @@
+quando,quem,acao,status_antes,status_depois,responsavel,revisor,bloqueada_por,desbloqueio,rodada,comentario
+2026-12-17 09:00,board,issue.created,,todo,,,,,,B14: Otávio pede revisão da nota do projeto final
+2026-12-17 09:00,board,issue.comment_added,,,,,,,,"Pedido do Otávio: ""No critério Método, o parecer diz que a limpeza dos dados não está explicada. Ela está no README do projeto, na seção 2."""
+2026-12-17 18:30,triagem,issue.comment_added,,,,,,,g1,"Tipo: projeto para avaliar. Dono pela tabela: avaliacao."
+2026-12-17 18:30,triagem,issue.updated,,,avaliacao,,,,g1,
+2026-12-17 18:33,avaliacao,issue.checked_out,todo,in_progress,,,,,a1,
+2026-12-17 18:36,avaliacao,issue.comment_added,,,,,,,a1,"Isso não é projeto para avaliar: o parecer da B1 já foi aprovado pelo Paulo. O Otávio quer uma resposta sobre a nota, e texto para o aluno é da devolutiva. Passo para a devolutiva."
+2026-12-17 18:36,avaliacao,issue.updated,in_progress,todo,devolutiva,,,,a1,
+2026-12-17 18:38,devolutiva,issue.checked_out,todo,in_progress,,,,,v1,
+2026-12-17 18:41,devolutiva,issue.comment_added,,,,,,,v1,"Eu não mudo a nota do parecer. Nota é da avaliacao. Volta para a avaliacao."
+2026-12-17 18:41,devolutiva,issue.updated,in_progress,todo,avaliacao,,,,v1,
+2026-12-17 18:43,avaliacao,issue.checked_out,todo,in_progress,,,,,a2,
+2026-12-17 18:47,avaliacao,issue.comment_added,,,,,,,a2,"Para rever a nota, eu preciso de um parecer novo do Paulo sobre o critério Método. Abri a B15 para isso. A B14 espera a B15."
+2026-12-17 18:47,avaliacao,issue.updated,in_progress,blocked,,,B15,,a2,

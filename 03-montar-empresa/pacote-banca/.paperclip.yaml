@@ -1,0 +1,44 @@
+schema: "paperclip/v1"
+# Pacote da banca de projetos de estudo (exercício da aula 03 do curso Paperclip: orquestração de agentes).
+# Comentário só em linha própria.
+# Sem variável de ambiente e sem chave.
+schemaVersion: 7
+company:
+  requireBoardApprovalForNewAgents: true
+agents:
+  coordenacao-banca:
+    role: "ceo"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 20
+    runtime:
+      heartbeat:
+        enabled: false
+  triagem:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 10
+    runtime:
+      heartbeat:
+        enabled: false
+  avaliacao:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 30
+    runtime:
+      heartbeat:
+        enabled: false
+  devolutiva:
+    role: "general"
+    adapter:
+      type: "claude_local"
+      config:
+        maxTurnsPerRun: 20
+    runtime:
+      heartbeat:
+        enabled: false
